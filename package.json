@@ -1,0 +1,15 @@
+{
+  "name": "muzzanjir-mvp",
+  "version": "1.0.0",
+  "description": "MuzZanjir — Aqlli sovuq zanjir (Cold Chain) IoT monitoringi va Raqamli Harorat Pasporti MVP platformasi",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "authors": [
+    "Ro'ziboyeva Munisa",
+    "Abdrimova Lobarxon"
+  ],
+  "license": "MIT"
+}

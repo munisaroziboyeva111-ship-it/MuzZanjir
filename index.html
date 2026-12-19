@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MuzZanjir — Aqlli Sovuq Zanjir va Raqamli Harorat Pasporti</title>
+  <meta name="description" content="Agro-eksport, oziq-ovqat va farmatsevtika yuklari uchun real vaqtda IoT harorat monitoringi hamda QR-kodli raqamli harorat pasporti platformasi." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand-link" aria-label="MuzZanjir bosh sahifa">
+        <img src="assets/logo.png" alt="MuzZanjir logotipi" class="brand-logo" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Yechim</a></li>
+        <li><a href="#dashboard">Jonli Panel</a></li>
+        <li><a href="#passport">Harorat Pasporti</a></li>
+        <li><a href="#roi">ROI Kalkulyator</a></li>
+        <li><a href="#pricing">Tariflar</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#passport" class="btn btn-outline btn-sm">Pasportni tekshirish</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Pilotga ulanish</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menyuni ochish">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            O'zbekiston va Markaziy Osiyo uchun B2B Cold-Chain IoT Platforma
+          </div>
+          <h1 class="hero-title">
+            Har bir daraja nazoratda. <span class="text-gradient">Har bir yuk ishonchda.</span>
+          </h1>
+          <p class="hero-desc">
+            <strong>MuzZanjir</strong> — sovutkichli omborlar va refrijerator transportlarda haroratni real vaqtda kuzatuvchi hamda har bir eksport partiyasi uchun soxtalashtirib bo'lmaydigan <strong>Raqamli Harorat Pasporti</strong> yaratuvchi aqlli tizim.
+          </p>
+          <div class="hero-cta">
+            <a href="#dashboard" class="btn btn-primary">Jonli monitoringni sinash</a>
+            <a href="#contact" class="btn btn-outline">Bepul pilot so'rash</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">40–60%</div>
+              <div class="stat-label">Nobudgarchilikni kamaytirish</div>
+            </div>
+            <div>
+              <div class="stat-value">&lt; 10 sek</div>
+              <div class="stat-label">Telegram / SMS ogohlantirish</div>
+            </div>
+            <div>
+              <div class="stat-value">HACCP &amp; GDP</div>
+              <div class="stat-label">Xalqaro sifat mosligi</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Live Telemetry Card -->
+        <div class="hero-card" aria-label="Jonli harorat ko'rsatkichi">
+          <div class="hero-card-top">
+            <div class="hero-card-title">Toshkent Agro-Ombor #1 · MZ-SENS-101</div>
+            <div class="live-pill">● JONLI</div>
+          </div>
+
+          <div class="hero-temp-box">
+            <div class="hero-temp-num" id="heroLiveTemp">+1.8°C</div>
+            <div class="hero-temp-meta">
+              <div>Me'yor: 0.0°C .. +4.0°C</div>
+              <div id="heroLastSync">Sinxronlangan</div>
+            </div>
+          </div>
+
+          <div class="hero-mini-grid">
+            <div class="hero-mini-item">
+              <div class="hero-mini-label">Namlik darajasi</div>
+              <div class="hero-mini-val">86% RH</div>
+            </div>
+            <div class="hero-mini-item">
+              <div class="hero-mini-label">Eshik sensori</div>
+              <div class="hero-mini-val">Yopiq · Xavfsiz</div>
+            </div>
+            <div class="hero-mini-item">
+              <div class="hero-mini-label">Aloqa rejimi</div>
+              <div class="hero-mini-val">NB-IoT + Oflayn xotira</div>
+            </div>
+            <div class="hero-mini-item">
+              <div class="hero-mini-label">Batareya zaxirasi</div>
+              <div class="hero-mini-val">94% (12 oy)</div>
+            </div>
+          </div>
+
+          <div class="hero-passport-bar">
+            <span><strong>Raqamli Pasport:</strong> MZ-2026-0841</span>
+            <a href="#passport" style="color: var(--mint-400); font-weight: 700;">Tekshirish →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Value & Solution -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Texnologik Yechim</span>
+          <h2 class="section-title">Sovuq zanjir uzilishiga qarshi 3 bosqichli himoya</h2>
+          <p class="section-subtitle">
+            O'zbekistonda tez buziluvchi mahsulotlarning 20–30 foizi harorat buzilishi sababli sifatini yo'qotadi. MuzZanjir bu yo'qotishlarni oldindan to'xtatadi.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/>
+              </svg>
+            </div>
+            <h3>1. Aqlli IoT Sensorlar</h3>
+            <p>
+              Harorat, namlik va eshik ochilib-yopilishini NB-IoT, GSM va LoRaWAN orqali uzluksiz o'lchaydi. Aloqa yo'q hududlarda ma'lumot ichki xotirada saqlanib, tarmoqqa ulanishi bilan avtomatik yuklanadi.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+              </svg>
+            </div>
+            <h3>2. Tezkor Ogohlantirish Tizimi</h3>
+            <p>
+              Harorat belgilangan chegaradan og'ishi yoki sovutkich eshigi ochiq qolishi bilan mas'ul xodim, haydovchi va dispetcherlarga 10 soniya ichida Telegram va SMS signal yuboriladi.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"/>
+                <rect x="14" y="3" width="7" height="7"/>
+                <rect x="3" y="14" width="7" height="7"/>
+                <path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6"/>
+              </svg>
+            </div>
+            <h3>3. Raqamli Harorat Pasporti</h3>
+            <p>
+              Har bir yuk partiyasi uchun kriptografik tasdiqlangan QR-kodli hisobot shakllanadi. Xaridor, bojxona va sug'urta kompaniyasi yuk tarixini 1 soniyada tekshiradi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Interactive Dashboard -->
+    <section class="section" id="dashboard">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Interaktiv MVP Demo</span>
+          <h2 class="section-title">Real vaqtda IoT Monitoring Paneli</h2>
+          <p class="section-subtitle">
+            Ombor yoki refrijeratorni tanlang va <strong>"Harorat og'ishini sinash"</strong> tugmasi orqali favqulodda ogohlantirish qanday ishlashini amalda ko'ring.
+          </p>
+        </div>
+
+        <div class="dashboard-shell">
+          <div class="dashboard-topbar">
+            <div class="sensor-tabs" id="sensorTabs"></div>
+            <div class="dashboard-controls">
+              <button type="button" class="btn btn-danger btn-sm" id="simulateBtn">⚠ Harorat og'ishini sinash</button>
+              <button type="button" class="btn btn-outline-light btn-sm" id="resetBtn">↺ Me'yorga qaytarish</button>
+            </div>
+          </div>
+
+          <div class="dashboard-body">
+            <div>
+              <div class="kpi-row">
+                <div class="kpi-box" id="kpiTempBox">
+                  <div class="kpi-label">Joriy harorat</div>
+                  <div class="kpi-val" id="kpiTemp">+1.8°C</div>
+                  <div class="kpi-sub" id="kpiRange">Me'yor: 0°C .. +4°C</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-label">Namlik</div>
+                  <div class="kpi-val" id="kpiHumidity">86%</div>
+                  <div class="kpi-sub">Nisbiy namlik</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-label">Eshik holati</div>
+                  <div class="kpi-val" id="kpiDoor">Yopiq</div>
+                  <div class="kpi-sub">Magnit sensor</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-label">Batareya</div>
+                  <div class="kpi-val" id="kpiBattery">94%</div>
+                  <div class="kpi-sub">Avtonom rejim</div>
+                </div>
+              </div>
+
+              <div class="chart-card">
+                <div class="chart-header">
+                  <div class="chart-title" id="chartTitle">Harorat dinamikasi</div>
+                  <span class="status-badge status-ok" id="statusBadge">● Me'yorda</span>
+                </div>
+                <div class="chart-wrap">
+                  <canvas id="tempChart"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <aside class="alerts-panel">
+              <div class="alerts-title">
+                <span>Obyekt pasporti va hodisalar jurnali</span>
+              </div>
+              <div class="sensor-meta-list" id="sensorMeta"></div>
+              <div class="alert-log" id="alertLog"></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Temperature Passport Verifier -->
+    <section class="section section-alt" id="passport">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Shaffoflik va Ishonch</span>
+          <h2 class="section-title">Raqamli Harorat Pasportini Tekshirish</h2>
+          <p class="section-subtitle">
+            Eksport xaridori, dorixona tarmog'i yoki sug'urta tashkiloti partiya kodi orqali mahsulotning butun yo'ldagi harorat tarixini tasdiqlaydi.
+          </p>
+        </div>
+
+        <div class="passport-grid">
+          <div class="passport-search-box">
+            <h3>Partiya raqamini kiriting</h3>
+            <p style="font-size:0.9rem; color:var(--text-secondary); margin-top:6px;">
+              QR-kodni skanerlaganda ochiladigan rasmiy tekshiruv oynasi. Sinab ko'rish uchun tayyor kodlardan birini bosing:
+            </p>
+            <div class="input-group">
+              <input type="text" id="passportInput" class="text-input" value="MZ-2026-0841" placeholder="Masalan: MZ-2026-0841" />
+              <button type="button" id="verifyPassportBtn" class="btn btn-primary">Tekshirish</button>
+            </div>
+            <div style="font-size:0.82rem; color:var(--text-muted); font-weight:600;">Namuna partiyalar:</div>
+            <div class="sample-chips">
+              <button type="button" class="sample-chip" data-code="MZ-2026-0841">MZ-2026-0841 (Gilos)</button>
+              <button type="button" class="sample-chip" data-code="MZ-2026-0912">MZ-2026-0912 (Qovun)</button>
+              <button type="button" class="sample-chip" data-code="MZ-2026-0775">MZ-2026-0775 (Farma)</button>
+              <button type="button" class="sample-chip" data-code="MZ-2026-1024">MZ-2026-1024 (Og'ishli)</button>
+            </div>
+          </div>
+
+          <div class="passport-card" id="passportResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROI Calculator -->
+    <section class="section section-dark" id="roi">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Iqtisodiy Samara</span>
+          <h2 class="section-title">MuzZanjir sizga yiliga qancha mablag' tejaydi?</h2>
+          <p class="section-subtitle">
+            Oylik mahsulot aylanmasi va hozirgi buzilish foizini belgilab, investitsiyaning qaytish muddatini hisoblang.
+          </p>
+        </div>
+
+        <div class="roi-card">
+          <div>
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="cargoSlider">Oylik sovuq zanjir yuklari qiymati</label>
+                <span class="slider-val" id="cargoVal">$50,000</span>
+              </div>
+              <input type="range" id="cargoSlider" min="5000" max="500000" step="5000" value="50000" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="lossSlider">Hozirgi buzilish / qaytarilish ulushi</label>
+                <span class="slider-val" id="lossVal">15%</span>
+              </div>
+              <input type="range" id="lossSlider" min="3" max="30" step="1" value="15" />
+            </div>
+
+            <p style="font-size:0.88rem; color:#CBD5E1;">
+              Hisoblash metodikasi: MuzZanjir joriy etilganda harorat buzilishidan kelib chiqadigan yo'qotishlar o'rtacha <strong>50%</strong> ga qisqaradi.
+            </p>
+          </div>
+
+          <div class="roi-results">
+            <div class="roi-metric">
+              <div class="roi-metric-label">Hozirgi yillik taxminiy yo'qotish</div>
+              <div class="roi-metric-num" id="roiCurrentLoss">$90,000</div>
+            </div>
+            <div class="roi-metric highlight">
+              <div class="roi-metric-label">MuzZanjir bilan yillik sof tejash</div>
+              <div class="roi-metric-num" id="roiSavings">$45,000</div>
+            </div>
+            <div class="roi-metric">
+              <div class="roi-metric-label">Tizim xarajatini qoplash muddati</div>
+              <div class="roi-metric-num" id="roiPayback">1 oydan kam</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">B2B Tariflar</span>
+          <h2 class="section-title">Shaffof HaaS + SaaS biznes modeli</h2>
+          <p class="section-subtitle">
+            Kichik sovutkichli omborlardan tortib yirik eksport klasterlari va farmatsevtika tarmoqlarigacha moslashuvchan paketlar.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>Start Ombor</h3>
+            <p style="font-size:0.88rem; color:var(--text-muted);">Kichik omborlar va do'kon tarmoqlari uchun</p>
+            <div class="price-amount">$49 <span>/ oyiga</span></div>
+            <ul class="price-list">
+              <li>3 tagacha IoT harorat sensori (ijara)</li>
+              <li>24/7 veb va mobil monitoring</li>
+              <li>Telegram va SMS ogohlantirishlar</li>
+              <li>Oylik HACCP hisobotlari (PDF)</li>
+            </ul>
+            <button type="button" class="btn btn-outline" data-plan="Start Ombor ($49/oy)">Tanlash</button>
+          </div>
+
+          <div class="price-card featured">
+            <span class="popular-tag">Eng ommabop</span>
+            <h3>Biznes Eksport</h3>
+            <p style="font-size:0.88rem; color:var(--text-muted);">Agro-eksportchilar va refrijerator parklari uchun</p>
+            <div class="price-amount">$179 <span>/ oyiga</span></div>
+            <ul class="price-list">
+              <li>12 tagacha IoT + GPS sensor (ijara)</li>
+              <li>Cheksiz Raqamli Harorat Pasportlari (QR)</li>
+              <li>Eshik ochilishi va namlik nazorati</li>
+              <li>Xaridor va sug'urta uchun onlayn havola</li>
+              <li>24/7 texnik qo'llab-quvvatlash</li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-plan="Biznes Eksport ($179/oy)">Pilot boshlash</button>
+          </div>
+
+          <div class="price-card">
+            <h3>Korporativ GDP</h3>
+            <p style="font-size:0.88rem; color:var(--text-muted);">Farmatsevtika va yirik klasterlar uchun</p>
+            <div class="price-amount">Maxsus <span>/ kelishuv</span></div>
+            <ul class="price-list">
+              <li>50+ sensor va kalibrlash sertifikati</li>
+              <li>WHO GDP va ERP/1C API integratsiyasi</li>
+              <li>Shaxsiy server yoki bulutli klaster</li>
+              <li>Sifat auditi va xodimlarni o'qitish</li>
+            </ul>
+            <button type="button" class="btn btn-outline" data-plan="Korporativ GDP">Taklif olish</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team & Pilot Form -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="founders-card">
+          <span class="eyebrow">Loyiha Asoschilari</span>
+          <h2 style="font-size:1.7rem; margin-bottom:10px;">MuzZanjir jamoasi bilan bog'laning</h2>
+          <p style="color:var(--text-secondary); font-size:0.95rem;">
+            14 kunlik bepul pilot sinoviga qo'shiling: omboringiz yoki refrijeratoringizga sinov sensorlarini o'rnatib, birinchi haftadanoq real ma'lumotlarni ko'ring.
+          </p>
+
+          <div class="founder-list">
+            <div class="founder-item">
+              <div class="founder-avatar">RM</div>
+              <div>
+                <div style="font-weight:800;">Ro'ziboyeva Munisa</div>
+                <div style="font-size:0.84rem; color:var(--text-muted);">Hammuassis · Mahsulot va Strategiya</div>
+              </div>
+            </div>
+            <div class="founder-item">
+              <div class="founder-avatar">AL</div>
+              <div>
+                <div style="font-weight:800;">Abdrimova Lobarxon</div>
+                <div style="font-size:0.84rem; color:var(--text-muted);">Hammuassis · Texnologiya va Operatsiyalar</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="pilot-form" id="pilotForm">
+          <h3 style="font-size:1.25rem; margin-bottom:4px;">Bepul pilot sinoviga ariza</h3>
+          <div class="form-row">
+            <div>
+              <label class="form-label" for="fullName">Ism va familiyangiz</label>
+              <input type="text" id="fullName" class="form-control" placeholder="Masalan: Aziz Karimov" required />
+            </div>
+            <div>
+              <label class="form-label" for="phoneInput">Telefon / Telegram</label>
+              <input type="tel" id="phoneInput" class="form-control" placeholder="+998 90 123 45 67" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label class="form-label" for="companyName">Kompaniya nomi</label>
+              <input type="text" id="companyName" class="form-control" placeholder="Agro Export MChJ" required />
+            </div>
+            <div>
+              <label class="form-label" for="sectorSelect">Faoliyat sohasi</label>
+              <select id="sectorSelect" class="form-control">
+                <option>Agro-eksport va meva-sabzavot</option>
+                <option>Sovutkichli omborxona</option>
+                <option>Refrijerator logistika</option>
+                <option>Farmatsevtika / Tibbiyot</option>
+                <option>Sut va go'sht ishlab chiqarish</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label" for="planSelect">Qiziqtirgan paket</label>
+            <select id="planSelect" class="form-control">
+              <option>Start Ombor ($49/oy)</option>
+              <option selected>Biznes Eksport ($179/oy)</option>
+              <option>Korporativ GDP</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-mint" style="width:100%; margin-top:6px;">
+            Pilot arizasini yuborish →
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-logo-wrap">
+            <img src="assets/logo.png" alt="MuzZanjir" style="height:36px;" />
+          </div>
+          <p style="margin-top:12px; max-width:380px; font-size:0.88rem;">
+            Aqlli sovuq zanjir IoT monitoringi va raqamli harorat pasporti platformasi.
+          </p>
+        </div>
+        <div style="display:flex; gap:22px; flex-wrap:wrap; font-size:0.9rem;">
+          <a href="#features">Yechim</a>
+          <a href="#dashboard">Jonli Panel</a>
+          <a href="#passport">Harorat Pasporti</a>
+          <a href="#roi">ROI</a>
+          <a href="#contact">Aloqa</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MuzZanjir. Barcha huquqlar himoyalangan.</span>
+        <span>Mualliflar: Ro'ziboyeva Munisa va Abdrimova Lobarxon</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
